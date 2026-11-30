@@ -1,6 +1,6 @@
 [versions]
 flyway = "13.13.0"
-sykepengerGradlePlugins = "20261029.1945"
+sykepengerGradlePlugins = "20261129.0010"
 tbdLibs = "20261125.1015"
 
 [libraries]
