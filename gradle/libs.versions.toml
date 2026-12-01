@@ -10,7 +10,7 @@ hikaricp = "com.zaxxer:HikariCP:7.1.0"
 jackson-kotlin = { module = "tools.jackson.module:jackson-module-kotlin" }
 kotliquery = "com.github.seratch:kotliquery:1.9.1"
 mockk = "io.mockk:mockk:1.14.12"
-postgresql = "org.postgresql:postgresql:42.7.14"
+postgresql = "org.postgresql:postgresql:42.7.15"
 rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026111908531795074794"
 
 tbdLibs-postgresTestdatabaser = { module = "com.github.navikt.tbd-libs:postgres-testdatabaser", version.ref = "tbdLibs" }
